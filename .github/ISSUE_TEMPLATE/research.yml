@@ -1,0 +1,25 @@
+name: Research options
+description: Compare implementations, hardware, tools, or other approaches before making a decision.
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What are we trying to decide?
+      description: Explain the question and where the outcome will be used.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options to investigate
+      description: List any known candidates and the current approach, if there is one.
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Requirements and trade-offs
+      description: Note what each option must support and what to compare, such as compatibility, performance, power use, cost, or maintenance.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence needed
+      description: Note what would help make the decision, such as datasheets, benchmarks, a prototype, or a hardware trial. Link any evidence you already have.

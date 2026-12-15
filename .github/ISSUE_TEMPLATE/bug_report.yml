@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a problem in this project.
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe what you saw, what you expected, and who or what was affected.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Share a minimal example or the steps that trigger the problem, if known.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and evidence
+      description: Include the relevant version, device or platform, and any useful logs or screenshots. Remove secrets and personal data before posting.
